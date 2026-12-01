@@ -10,7 +10,7 @@
 
 
 <a href='https://shaelynz.github.io/gaublend_project/'><img src='https://img.shields.io/badge/Project-Page-green.svg'></a> 
-<a href=''><img src='https://img.shields.io/badge/Paper-arXiv-red'></a>
+<a href='https://arxiv.org/abs/2611.38753'><img src='https://img.shields.io/badge/Paper-arXiv-red'></a>
 
 <b>TL;DR</b>: From a single source image, GauBlend generates a canonical Gaussian avatar with a dynamic appearance blending basis via one-step diffusion. The basis can be efficient blended with driving expressions, enabling natural animation at 114 FPS.
 
@@ -32,7 +32,7 @@ Coming soon. Please stay tuned. -->
 @article{zhao2026gaublend,
   title={GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars},
   author={Zhao, Shuling and Hung, Andrew and Zhou, Boyao and Xu, Dan},
-  journal={arXiv preprint arXiv:xxxx.xxxxx},
+  journal={arXiv preprint arXiv:2611.38753},
   year={2026}
 }
 ```
